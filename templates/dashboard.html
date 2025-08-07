@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container">
+    <div class="jumbotron">
+        <h1>Welcome to Dashbord</h1>
+        <p>Welcome {{user.username }}</p>
+        <p>Email: {{ user.email }}</p>
+        <p>Address: {{ user.userProfile.address }}</p>
+        <p>Street: {{ user.suerProfile.street }}</p>
+        <p>City: {{ user.userProfile.city }}</p>
+        <p>Zipcode: {{ user.userProfile.zipcode }}</p>
+        <a class="btn btn-danger" href="{% url 'update' %}">Update</a>
+    </div>
+</div>
+
+
+
+{% endblock %}
+

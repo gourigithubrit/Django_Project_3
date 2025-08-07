@@ -1,0 +1,22 @@
+{% include 'base.html' %}
+
+{% block content %}
+
+<div class="container">
+        <div class="jumbotron">
+            <h1>Login Form</h1>
+            <form action="" method="POST">
+                {% csrf_token %}
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="username" name="username"><br><br>
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="password" name="password"><br><br>
+                <input type="submit" class="btn btn-primary" value="LOGIN">
+            </form>
+        </div>
+</div>
+{% endblock %}
+
+ <!-- username
+         password
+         Login Button -->

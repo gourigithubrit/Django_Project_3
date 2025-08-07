@@ -1,0 +1,16 @@
+{% include 'base.html' %}
+
+{% block content %}
+<div class="container">
+    <div class="jumbotron">
+        <div class="card card-body">
+            {% csrf_token %}
+            <h1>Update your details..</h1>
+            {{ form.as_p }}
+                
+            
+        </div>
+    </div>
+</div>
+
+{% endblock %}
